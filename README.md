@@ -84,13 +84,6 @@ Default output filenames:
 - `t2s` → `book.simplified.epub`
 - `s2t` → `book.traditional.epub`
 
-## Example
-
-This repo was used to convert:
-
-- `books/月下小景.epub` → `books/月下小景.simplified.epub`
-- `books/月下小景.simplified.epub` → `books/月下小景.simplified.traditional.epub`
-
 ## Project Structure
 
 ```text
