@@ -1,0 +1,14 @@
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.simplified.epub
+*.traditional.epub
+build/
+dist/
+*.egg-info/
+
+books/
+output/
